@@ -1,0 +1,7 @@
+# Versions used for the results in the paper (Python 3.11).
+# Training (qrac_qnn.py) needs PyTorch, preferably with CUDA; everything else runs on a CPU.
+torch==2.11.0
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==3.1.1
